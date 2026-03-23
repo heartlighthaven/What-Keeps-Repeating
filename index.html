@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What Keeps Repeating</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-shell">
+    <div class="moon">☾</div>
+
+    <h1>What Keeps Repeating</h1>
+    <p class="subtitle">
+      Move through the loop gently. Notice what happened, how it felt, and what it led to.
+      Then take one honest look at what may be repeating.
+    </p>
+
+    <section class="loop-card" id="inputCard">
+      <div class="step-indicator" id="stepIndicator"></div>
+
+      <div class="step-header">
+        <div class="step-chip" id="stepCount">Step 1 of 5</div>
+        <h2 class="step-label" id="stepLabel">Trigger</h2>
+        <p class="step-prompt" id="stepPrompt">What happened?</p>
+      </div>
+
+      <div class="input-wrap">
+        <textarea id="stepInput" placeholder="Write whatever feels true. You do not need to get it perfect."></textarea>
+      </div>
+
+      <div class="button-row">
+        <button class="secondary-btn" id="backBtn" type="button">Back</button>
+        <button class="primary-btn" id="nextBtn" type="button">Continue</button>
+      </div>
+    </section>
+
+    <section class="reflection-card hidden" id="reflectionCard">
+      <h2 class="reflection-title">Read it back slowly</h2>
+      <p class="reflection-intro">No judgment. Just notice what stands out.</p>
+
+      <div id="printArea">
+        <div class="loop-grid" id="loopGrid"></div>
+        <div class="repeat-line" id="repeatLine"></div>
+
+        <div class="guided-card">
+          <div class="guided-label" id="guidedLabel">Reflection question 1 of 6</div>
+          <h3 class="guided-question" id="guidedQuestion"></h3>
+          <textarea
+            id="guidedAnswer"
+            class="guided-answer"
+            placeholder="You can sit with this, write a little, or write a lot."
+          ></textarea>
+
+          <div class="button-row">
+            <button class="secondary-btn" id="prevQuestionBtn" type="button">Previous</button>
+            <button class="primary-btn" id="nextQuestionBtn" type="button">Next</button>
+          </div>
+        </div>
+
+        <div class="print-only" id="printAnswers"></div>
+      </div>
+
+      <p class="soft-note">
+        You do not have to fix everything right now. Just see it clearly.
+      </p>
+
+      <div class="button-row">
+        <button class="secondary-btn" id="printBtn" type="button">Print / Save PDF</button>
+        <button class="secondary-btn" id="downloadBtn" type="button">Download</button>
+        <button class="secondary-btn" id="editBtn" type="button">Edit</button>
+        <button class="primary-btn" id="restartBtn" type="button">Restart</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
